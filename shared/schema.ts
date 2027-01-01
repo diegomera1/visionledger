@@ -1,8 +1,5 @@
 import { z } from 'zod'
-export const kinds = ['carton', 'tote', 'drum'] as const
-export const marks = ['pending', 'confirmed', 'flagged'] as const
-export const labels = { carton: 'Carton', tote: 'Tote', drum: 'Drum' } as const
-export const statuses = { pending: 'Unreviewed', confirmed: 'Confirmed', flagged: 'Flagged' } as const
+import { kinds, marks } from './labels'
 export const digest = z.string().regex(/^[a-f0-9]{64}$/)
 export const uid = z.string().regex(/^[a-f0-9]{16}$/)
 const line = z.string().regex(/^[a-z][a-z0-9-]{1,24}$/)
