@@ -74,9 +74,9 @@ def evaluate(scene: Scene, result: Analysis) -> tuple[Counts, Counts, dict[str, 
             return 125 <= obs.box.cx <= WIDTH - 125
 
         truth = [
-            Observation(index, l.spec.kind, scene.box(l, index))
-            for l in scene.loads
-            if l.spec.kind != "other"
+            Observation(index, load.spec.kind, scene.box(load, index))
+            for load in scene.loads
+            if load.spec.kind != "other"
         ]
         counts, _ = match(list(filter(inside, detected)), list(filter(inside, truth)), 0)
         frame_counts.add(counts)

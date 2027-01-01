@@ -1,4 +1,4 @@
-"""Render three fictional conveyor recordings with independent truth annotations.
+"""Render fictional conveyor recordings with independent truth annotations.
 
 Only evaluation code may consume truth. Detection operates on decoded pixels.
 """
@@ -43,23 +43,24 @@ class Scene:
         return load.spec.bounds(center, load.baseline)
 
 
-def scenes() -> tuple[Scene, ...]:
-    def scene(
-        code: str,
-        title: str,
-        condition: str,
-        index: int,
-        velocity: int,
-        gain: float,
-        layout: list[tuple[int, str, str]],
-    ) -> Scene:
-        epoch = int(datetime(2026, 11, 18, 10 + index * 2, 15, tzinfo=UTC).timestamp() * 1000)
-        loads = tuple(
-            Load(frame, item(kind, 91001 + index * 100 + i, variant), 344 + ((i * 11) % 30))
-            for i, (frame, kind, variant) in enumerate(layout)
-        )
-        return Scene(code, title, condition, epoch, velocity, gain, loads)
+def scene(
+    code: str,
+    title: str,
+    condition: str,
+    index: int,
+    velocity: int,
+    gain: float,
+    layout: list[tuple[int, str, str]],
+) -> Scene:
+    epoch = int(datetime(2026, 11, 18, 10 + index * 2, 15, tzinfo=UTC).timestamp() * 1000)
+    loads = tuple(
+        Load(frame, item(kind, 91001 + index * 100 + i, variant), 344 + ((i * 11) % 30))
+        for i, (frame, kind, variant) in enumerate(layout)
+    )
+    return Scene(code, title, condition, epoch, velocity, gain, loads)
 
+
+def scenes() -> tuple[Scene, ...]:
     return (
         scene(
             "inbound",
@@ -145,7 +146,7 @@ def machine(scene: Scene) -> Image:
     line(frame, (355, 24), (603, 24), ink("506672"))
     type_on(
         frame,
-        "LINE  0" + str(["inbound", "sorting", "dispatch"].index(scene.code) + 1),
+        "LINE  0" + str(["inbound", "sorting", "dispatch", "transfer", "returns"].index(scene.code) + 1),
         384,
         64,
         0.85,
@@ -236,15 +237,58 @@ def frame_at(scene: Scene, base: Image, index: int) -> tuple[Image, list[Observa
     for load, b in sorted(active, key=lambda pair: pair[0].baseline):
         place(im, load.spec, b)
         truth.append(Observation(index, load.spec.kind, b))
-    if scene.code == "dispatch":
+    if scene.code in {"dispatch", "returns"}:
         # Foreground parts of the machine occlude a fixed strip of every frame.
         rect(im, (514, 97), (523, 411), ink("1f3643"))
         line(im, (514, 97), (514, 411), ink("3f5360"), 2)
         rect(im, (510, 98), (526, 129), ink("747f7f"))
         rect(im, (510, 395), (526, 409), ink("758993"))
     gain = scene.gain
-    if scene.code == "sorting":
+    if scene.code in {"sorting", "transfer"}:
         gain += 0.03 * np.sin(index / 22)
     if abs(gain - 1) > 0.001:
         im = np.asarray(cv2.convertScaleAbs(im, alpha=float(gain)), dtype=np.uint8)
     return im, truth
+
+
+def holdout() -> tuple[Scene, ...]:
+    """Additional seeds for the final, post-tuning diagnostic only."""
+    return (
+        scene(
+            "transfer",
+            "Transfer belt",
+            "Dim light and a close pair",
+            3,
+            204,
+            0.60,
+            [
+                (65, "tote", "green"),
+                (101, "drum", "steel"),
+                (135, "other", ""),
+                (170, "carton", ""),
+                (187, "tote", "green"),
+                (238, "drum", ""),
+                (274, "carton", "pale"),
+                (324, "tote", ""),
+            ],
+        ),
+        scene(
+            "returns",
+            "Return dock",
+            "Obstruction and tight spacing",
+            4,
+            224,
+            0.83,
+            [
+                (60, "carton", "pale"),
+                (103, "drum", ""),
+                (143, "tote", ""),
+                (158, "tote", "green"),
+                (199, "other", "wrapped"),
+                (232, "carton", "oversize"),
+                (248, "carton", ""),
+                (291, "drum", "steel"),
+                (337, "carton", ""),
+            ],
+        ),
+    )
