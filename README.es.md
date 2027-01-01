@@ -2,6 +2,8 @@
 
 **In development · Solo datos sintéticos · Verificación local**
 
+[Ver la demo local · 53 s](docs/demo.mp4) · [Subtítulos en español](docs/demo.es.vtt) · [English captions](docs/demo.en.vtt)
+
 [English](README.md) · [Modelo](docs/model-card.md) · [Resultados](docs/evidence.md) · [Guía de entrevista](docs/study.md)
 
 Un equipo de bodega necesita comprobar qué objeto cruzó una línea y en qué momento. VisionLedger genera escenas propias, clasifica la carga, construye una trayectoria por objeto y enlaza cada cruce a su clip y al fotograma original. Las decisiones humanas se registran por separado.

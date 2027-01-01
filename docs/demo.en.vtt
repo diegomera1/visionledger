@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.980
+Five synthetic recordings are indexed by object class and time. No people or cameras.
+
+00:00:03.980 --> 00:00:07.180
+The blue tote crossed the inspection line at 5.35 seconds in the original recording.
+
+00:00:07.180 --> 00:00:14.110
+Play the three-second evidence clip. The box only appears on the inspected frame.
+
+00:00:14.110 --> 00:00:17.710
+Switch to the original video. The event links to frame 107 at exactly the same instant.
+
+00:00:17.710 --> 00:00:20.590
+Search for cartons between five and ten seconds on the dispatch lane.
+
+00:00:20.590 --> 00:00:25.650
+Two adjacent objects used to merge here. The detector now separates their visible edges.
+
+00:00:25.650 --> 00:00:30.810
+The reviewer changes the status. The stored video and the model output stay unchanged.
+
+00:00:30.810 --> 00:00:35.790
+Verify the downloaded bytes against SHA-256. The read-only MCP client checks this too.
+
+00:00:35.790 --> 00:00:40.770
+Held-out scenes contain 15 labeled crossings. The model found 13, with no extra events.
+
+00:00:40.770 --> 00:00:45.850
+Two cartons overlap. The amber box shows a missed reference label, not a prediction.
+
+00:00:45.850 --> 00:00:50.030
+The tuning clips are reported separately. Their scores do not predict field performance.
+
+00:00:50.030 --> 00:00:53.240
+An event link includes both the dataset and the unique crossing ID.
+

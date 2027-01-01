@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.980
+Cinco vídeos sintéticos se indexan por objeto y tiempo. No hay personas ni cámaras.
+
+00:00:03.980 --> 00:00:07.180
+El contenedor azul cruzó la línea a los 5,35 segundos del vídeo original.
+
+00:00:07.180 --> 00:00:14.110
+El clip dura tres segundos. El recuadro solo aparece en el fotograma inspeccionado.
+
+00:00:14.110 --> 00:00:17.710
+La grabación original se abre en ese mismo instante, en el fotograma 107.
+
+00:00:17.710 --> 00:00:20.590
+Busca cajas entre los segundos cinco y diez en la línea de despacho.
+
+00:00:20.590 --> 00:00:25.650
+Antes se unían dos objetos contiguos. El detector ahora separa sus bordes visibles.
+
+00:00:25.650 --> 00:00:30.810
+La revisión cambia el estado. Se conservan el vídeo y la predicción originales.
+
+00:00:30.810 --> 00:00:35.790
+Se comparan los bytes descargados con la huella SHA-256. El cliente MCP también lo comprueba.
+
+00:00:35.790 --> 00:00:40.770
+El modelo encontró 13 de 15 cruces reservados y no agregó eventos falsos.
+
+00:00:40.770 --> 00:00:45.850
+Dos cajas se superponen. El recuadro ámbar señala una etiqueta de referencia omitida.
+
+00:00:45.850 --> 00:00:50.030
+Los resultados de ajuste son independientes. No predicen el rendimiento en campo.
+
+00:00:50.030 --> 00:00:53.240
+El enlace identifica tanto el conjunto de datos como el cruce concreto.
+

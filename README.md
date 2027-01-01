@@ -2,6 +2,8 @@
 
 **In development · Synthetic data only · Verified locally**
 
+[Watch the local demo · 53 s](docs/demo.mp4) · [English captions](docs/demo.en.vtt) · [Subtítulos en español](docs/demo.es.vtt)
+
 [Español](README.es.md) · [Evaluation](docs/evidence.md) · [Model card](docs/model-card.md) · [API](contract/openapi.json) · [Study guide](docs/study.md)
 
 A warehouse analyst wants to check which shipment crossed a line and when. A count alone cannot settle a discrepancy. VisionLedger finds crossings in generated conveyor footage, extracts a short clip, links it to an exact source frame and records the reviewer’s decision independently.

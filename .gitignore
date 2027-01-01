@@ -36,3 +36,6 @@ build/
 *.xml
 *.onnx
 *.pt
+
+# Checked-in synthetic walkthrough for reviewers
+!docs/demo.mp4
