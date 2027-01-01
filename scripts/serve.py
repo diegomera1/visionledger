@@ -24,6 +24,10 @@ from vision.transport import import_bundle, local_token, origin  # noqa: E402
 
 
 def ending(number: int, frame: FrameType | None) -> None:
+    # A parent shell and a process supervisor can both forward termination.
+    # Finish teardown once even if a second signal arrives during cleanup.
+    signal.signal(signal.SIGTERM, signal.SIG_IGN)
+    signal.signal(signal.SIGINT, signal.SIG_IGN)
     raise SystemExit(0)
 
 
@@ -87,7 +91,7 @@ def main() -> None:
             cwd=ROOT,
             stdout=log,
             stderr=log,
-            start_new_session=True,
+            start_new_session=not args.test,
         )
         try:
             with httpx.Client(trust_env=False, timeout=1) as http:
@@ -117,11 +121,17 @@ def main() -> None:
                 raise RuntimeError("Local Worker stopped unexpectedly")
         finally:
             if process.poll() is None:
-                os.killpg(process.pid, signal.SIGTERM)
+                if args.test:
+                    process.terminate()
+                else:
+                    os.killpg(process.pid, signal.SIGTERM)
                 try:
                     process.wait(timeout=8)
                 except subprocess.TimeoutExpired:
-                    os.killpg(process.pid, signal.SIGKILL)
+                    if args.test:
+                        process.kill()
+                    else:
+                        os.killpg(process.pid, signal.SIGKILL)
                     process.wait()
 
 

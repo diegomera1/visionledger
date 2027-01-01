@@ -16,10 +16,10 @@ export default defineConfig({
     launchOptions: { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH },
   },
   webServer: {
-    command: 'uv run --frozen python scripts/serve.py --test',
+    command: 'exec .venv/bin/python scripts/serve.py --test',
     url: `${origin}/api/ready`,
     reuseExistingServer: false,
-    gracefulShutdown: { signal: 'SIGTERM', timeout: 5000 },
+    gracefulShutdown: { signal: 'SIGTERM', timeout: 12000 },
     timeout: 180_000,
     stdout: 'ignore',
     stderr: 'pipe',
