@@ -1,0 +1,422 @@
+{
+  "frameDetection": {
+    "truePositives": 877,
+    "falsePositives": 0,
+    "falseNegatives": 110,
+    "precision": 1.0,
+    "recall": 0.88855
+  },
+  "crossings": {
+    "truePositives": 13,
+    "falsePositives": 0,
+    "falseNegatives": 2,
+    "precision": 1.0,
+    "recall": 0.86667
+  },
+  "p50ms": 0.6695,
+  "p95ms": 1.0954,
+  "scenes": [
+    {
+      "code": "transfer",
+      "condition": "Dim light and a close pair",
+      "frames": 400,
+      "frameDetection": {
+        "truePositives": 483,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "crossings": {
+        "truePositives": 7,
+        "falsePositives": 0,
+        "falseNegatives": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "decodeDetectTrackMs": 385.16,
+      "calibration": "empty first frame",
+      "annotations": [
+        {
+          "kind": "tote",
+          "frame": 65,
+          "ms": 3250,
+          "box": [
+            395,
+            217,
+            170,
+            127
+          ]
+        },
+        {
+          "kind": "drum",
+          "frame": 101,
+          "ms": 5050,
+          "box": [
+            431,
+            223,
+            99,
+            132
+          ]
+        },
+        {
+          "kind": "carton",
+          "frame": 170,
+          "ms": 8500,
+          "box": [
+            417,
+            242,
+            126,
+            105
+          ]
+        },
+        {
+          "kind": "tote",
+          "frame": 187,
+          "ms": 9350,
+          "box": [
+            388,
+            237,
+            184,
+            121
+          ]
+        },
+        {
+          "kind": "drum",
+          "frame": 238,
+          "ms": 11900,
+          "box": [
+            431,
+            238,
+            98,
+            131
+          ]
+        },
+        {
+          "kind": "carton",
+          "frame": 274,
+          "ms": 13700,
+          "box": [
+            401,
+            207,
+            158,
+            143
+          ]
+        },
+        {
+          "kind": "tote",
+          "frame": 324,
+          "ms": 16200,
+          "box": [
+            413,
+            240,
+            134,
+            121
+          ]
+        }
+      ],
+      "distractors": [
+        135
+      ],
+      "predictions": [
+        {
+          "kind": "tote",
+          "frame": 65,
+          "ms": 3250,
+          "box": [
+            395,
+            216,
+            169,
+            130
+          ],
+          "truthIndex": 0
+        },
+        {
+          "kind": "drum",
+          "frame": 101,
+          "ms": 5050,
+          "box": [
+            430,
+            228,
+            101,
+            127
+          ],
+          "truthIndex": 1
+        },
+        {
+          "kind": "carton",
+          "frame": 170,
+          "ms": 8500,
+          "box": [
+            416,
+            242,
+            129,
+            106
+          ],
+          "truthIndex": 2
+        },
+        {
+          "kind": "tote",
+          "frame": 187,
+          "ms": 9350,
+          "box": [
+            388,
+            236,
+            182,
+            124
+          ],
+          "truthIndex": 3
+        },
+        {
+          "kind": "drum",
+          "frame": 238,
+          "ms": 11900,
+          "box": [
+            430,
+            237,
+            102,
+            135
+          ],
+          "truthIndex": 4
+        },
+        {
+          "kind": "carton",
+          "frame": 274,
+          "ms": 13700,
+          "box": [
+            401,
+            207,
+            159,
+            144
+          ],
+          "truthIndex": 5
+        },
+        {
+          "kind": "tote",
+          "frame": 324,
+          "ms": 16200,
+          "box": [
+            413,
+            240,
+            133,
+            112
+          ],
+          "truthIndex": 6
+        }
+      ],
+      "missed": []
+    },
+    {
+      "code": "returns",
+      "condition": "Obstruction and tight spacing",
+      "frames": 400,
+      "frameDetection": {
+        "truePositives": 394,
+        "falsePositives": 0,
+        "falseNegatives": 110,
+        "precision": 1.0,
+        "recall": 0.78175
+      },
+      "crossings": {
+        "truePositives": 6,
+        "falsePositives": 0,
+        "falseNegatives": 2,
+        "precision": 1.0,
+        "recall": 0.75
+      },
+      "decodeDetectTrackMs": 372.84,
+      "calibration": "empty first frame",
+      "annotations": [
+        {
+          "kind": "carton",
+          "frame": 60,
+          "ms": 3000,
+          "box": [
+            405,
+            209,
+            151,
+            135
+          ]
+        },
+        {
+          "kind": "drum",
+          "frame": 103,
+          "ms": 5150,
+          "box": [
+            429,
+            221,
+            102,
+            134
+          ]
+        },
+        {
+          "kind": "tote",
+          "frame": 143,
+          "ms": 7150,
+          "box": [
+            413,
+            249,
+            134,
+            117
+          ]
+        },
+        {
+          "kind": "tote",
+          "frame": 158,
+          "ms": 7900,
+          "box": [
+            385,
+            223,
+            191,
+            124
+          ]
+        },
+        {
+          "kind": "carton",
+          "frame": 232,
+          "ms": 11600,
+          "box": [
+            375,
+            221,
+            211,
+            148
+          ]
+        },
+        {
+          "kind": "carton",
+          "frame": 248,
+          "ms": 12400,
+          "box": [
+            394,
+            251,
+            172,
+            99
+          ]
+        },
+        {
+          "kind": "drum",
+          "frame": 291,
+          "ms": 14550,
+          "box": [
+            432,
+            223,
+            97,
+            138
+          ]
+        },
+        {
+          "kind": "carton",
+          "frame": 337,
+          "ms": 16850,
+          "box": [
+            415,
+            249,
+            131,
+            123
+          ]
+        }
+      ],
+      "distractors": [
+        199
+      ],
+      "predictions": [
+        {
+          "kind": "carton",
+          "frame": 60,
+          "ms": 3000,
+          "box": [
+            403,
+            209,
+            155,
+            138
+          ],
+          "truthIndex": 0
+        },
+        {
+          "kind": "drum",
+          "frame": 103,
+          "ms": 5150,
+          "box": [
+            426,
+            220,
+            108,
+            138
+          ],
+          "truthIndex": 1
+        },
+        {
+          "kind": "tote",
+          "frame": 143,
+          "ms": 7150,
+          "box": [
+            412,
+            248,
+            138,
+            120
+          ],
+          "truthIndex": 2
+        },
+        {
+          "kind": "tote",
+          "frame": 158,
+          "ms": 7900,
+          "box": [
+            384,
+            222,
+            194,
+            128
+          ],
+          "truthIndex": 3
+        },
+        {
+          "kind": "drum",
+          "frame": 291,
+          "ms": 14550,
+          "box": [
+            431,
+            222,
+            99,
+            139
+          ],
+          "truthIndex": 6
+        },
+        {
+          "kind": "carton",
+          "frame": 337,
+          "ms": 16850,
+          "box": [
+            412,
+            248,
+            136,
+            126
+          ],
+          "truthIndex": 7
+        }
+      ],
+      "missed": [
+        {
+          "kind": "carton",
+          "frame": 232,
+          "ms": 11600,
+          "box": [
+            375,
+            221,
+            211,
+            148
+          ]
+        },
+        {
+          "kind": "carton",
+          "frame": 248,
+          "ms": 12400,
+          "box": [
+            394,
+            251,
+            172,
+            99
+          ]
+        }
+      ]
+    }
+  ]
+}
