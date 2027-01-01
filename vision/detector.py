@@ -32,6 +32,36 @@ class Analysis:
     total_ms: float
 
 
+def separate(mask: Image, region: Box) -> list[Box]:
+    """Find a visible gap hidden by the horizontal closing operation.
+
+    Split a wide component only where the pre-closing mask leaves a
+    sufficiently empty column. Refuse to guess through a solid occlusion.
+    """
+    if region.width <= 226:
+        return [region]
+    if region.width > 452:
+        return []
+    roi = region.crop(mask)
+    coverage = np.count_nonzero(roi, axis=0)
+    min_left = max(56, region.width - 226)
+    gaps = np.flatnonzero(coverage <= 0.11 * region.height)
+    valid = gaps[(gaps >= min_left) & (gaps <= region.width - min_left)]
+    if not len(valid):
+        return []
+    divider = int(valid[np.argmin(np.abs(valid - region.width / 2))])
+    parts = []
+    for left, right in ((0, divider), (divider, region.width)):
+        half = roi[:, left:right]
+        if cv2.countNonZero(half) < 2850:
+            return []
+        x, y, w, h = cv2.boundingRect(half)
+        if not 55 <= w <= 226 or not 39 <= h <= 190:
+            return []
+        parts.append(Box(region.left + left + x, region.top + y, w, h))
+    return parts
+
+
 class Detector:
     """Calibrated foreground proposals followed by a learned crop classifier."""
 
@@ -50,8 +80,8 @@ class Detector:
         blue, green, red = cv2.split(delta)
         peak = cv2.max(cv2.max(blue, green), red)
         _, mask = cv2.threshold(peak, 32, 255, cv2.THRESH_BINARY)
-        mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, self.opening)
-        mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, self.closing)
+        opened = cv2.morphologyEx(mask, cv2.MORPH_OPEN, self.opening)
+        mask = cv2.morphologyEx(opened, cv2.MORPH_CLOSE, self.closing)
         contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
         out = []
         for contour in contours:
@@ -59,15 +89,16 @@ class Detector:
             if (
                 x < 1
                 or x + w >= WIDTH
-                or not 55 <= w <= 226
+                or not 55 <= w <= 452
                 or not 39 <= h <= 190
                 or cv2.contourArea(contour) < 2850
             ):
                 continue
-            box = Box(x, y + 158, w, h)
-            kind = self.classifier.predict(box.crop(frame))
-            if kind != "other":
-                out.append(Observation(index, kind, box))
+            for part in separate(np.asarray(opened, dtype=np.uint8), Box(x, y, w, h)):
+                box = Box(part.left, part.top + 158, part.width, part.height)
+                kind = self.classifier.predict(box.crop(frame))
+                if kind != "other":
+                    out.append(Observation(index, kind, box))
         return sorted(out, key=lambda x: x.box.left)
 
 
