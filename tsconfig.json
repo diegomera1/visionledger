@@ -26,7 +26,6 @@
     "src",
     "shared",
     "e2e",
-    "*.ts",
-    "checks"
+    "*.ts"
   ]
 }
