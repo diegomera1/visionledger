@@ -42,6 +42,14 @@ npm run mcp -- --all
 
 The client launches a separate stdio server process. It resolves the same catalog through the Worker, verifies clip bytes, and prints a local evidence link including dataset and event IDs. [MCP protocol and API behavior](docs/interface.md).
 
+## Engineering walkthrough
+
+![Can a result lead back to its frame?](docs/decision.en.svg)
+
+Follow one time-stamped event to the exact clip and frame. Then inspect the two overlapping cartons that the detector missed. The result describes these synthetic scenes only.
+
+[Reproduce the checks](docs/evidence.md) · [Study guide](docs/study.md) · [AI assistance](docs/AI-ASSISTANCE.md)
+
 ## Architecture
 
 ```mermaid

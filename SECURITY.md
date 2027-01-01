@@ -1,6 +1,6 @@
 # Security policy for VisionLedger
 
-This is an isolated portfolio project. It has not been approved for production data or public exposure. Use only local, synthetic fixtures. Do not paste credentials or real records into issues, logs, screenshots or pull requests. Keep local settings and generated data out of Git.
+This repository is intended for source review and isolated demonstrations. Run it on loopback. Never expose the demo server or its sample accounts to the internet. Use only local, synthetic fixtures. Do not paste credentials or real records into issues, logs, screenshots or pull requests. Keep local settings and generated data out of Git.
 
 ## Trust boundary
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 494" width="1120" height="494" role="img" aria-labelledby="caption detail" xml:lang="es">
+<title id="caption">VisionLedger · Del resultado al fotograma original</title>
+<desc id="detail">Sigue un evento con marca de tiempo hasta su fotograma y su clip. Después inspecciona las dos cajas superpuestas que el detector omitió. La medición se limita a estas escenas sintéticas.</desc>
+<rect width="1120" height="494" rx="24" fill="#faf9f4"/>
+<circle cx="49" cy="45" r="5.5" fill="#db5829"/>
+<text x="66" y="51" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="16" text-anchor="start" letter-spacing="1.4" data-limit="390">VISIONLEDGER</text>
+<text x="1080" y="51" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="end" letter-spacing="1.4" data-limit="350">ARQUITECTURA    /    06</text>
+<path d="M40 75H1080" stroke="#C6D7CF" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="132" fill="#133d34" font-family="Georgia,serif" font-weight="500" font-size="42" text-anchor="start" letter-spacing="-0.9" data-limit="875">Del resultado al fotograma original</text>
+<path d="M930 99h37v32h-37Z" stroke="#3e6056" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="934" y="108" width="15" height="15" rx="2" fill="#6B4C18"/>
+<path d="M980 99h37v32h-37Z" stroke="#3e6056" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="990" y="108" width="15" height="15" rx="2" fill="#6B4C18"/>
+<path d="M1030 99h37v32h-37Z" stroke="#3e6056" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1046" y="108" width="15" height="15" rx="2" fill="#6B4C18"/>
+<path d="M1008 90V140" stroke="#dd602b" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="174" width="227" height="128" rx="14" fill="#133d34"/>
+<text x="57" y="203" fill="#eac392" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" text-anchor="start" letter-spacing="1" data-limit="60">01</text>
+<text x="57" y="243" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="21" text-anchor="start" letter-spacing="-0.28" data-limit="195">Cinta sintética</text>
+<text x="57" y="274" fill="#e3efe5" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="17.7" text-anchor="start" letter-spacing="0" data-limit="195">Generar el vídeo</text>
+<path d="M277 238h23m-8-8 8 8-8 8" stroke="#6B4C18" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="311" y="174" width="227" height="128" rx="14" fill="#e6eee8"/>
+<text x="328" y="203" fill="#6B4C18" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" text-anchor="start" letter-spacing="1" data-limit="60">02</text>
+<text x="328" y="243" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="21" text-anchor="start" letter-spacing="-0.28" data-limit="195">OpenCV + SVM</text>
+<text x="328" y="274" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="17.7" text-anchor="start" letter-spacing="0" data-limit="195">Seguir los objetos</text>
+<path d="M548 238h23m-8-8 8 8-8 8" stroke="#6B4C18" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="582" y="174" width="227" height="128" rx="14" fill="#e6eee8"/>
+<text x="599" y="203" fill="#6B4C18" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" text-anchor="start" letter-spacing="1" data-limit="60">03</text>
+<text x="599" y="243" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="21" text-anchor="start" letter-spacing="-0.28" data-limit="195">FFmpeg</text>
+<text x="599" y="274" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="17.7" text-anchor="start" letter-spacing="0" data-limit="195">Extraer un clip</text>
+<path d="M819 238h23m-8-8 8 8-8 8" stroke="#6B4C18" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="853" y="174" width="227" height="128" rx="14" fill="#e6eee8"/>
+<text x="870" y="203" fill="#6B4C18" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" text-anchor="start" letter-spacing="1" data-limit="60">04</text>
+<text x="870" y="243" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="21" text-anchor="start" letter-spacing="-0.28" data-limit="195">API y MCP</text>
+<text x="870" y="274" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="17.7" text-anchor="start" letter-spacing="0" data-limit="195">Abrir la evidencia</text>
+<path d="M40 337H1080" stroke="#c4d4ca" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="377" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="start" letter-spacing="1" data-limit="201">PRUEBA LOCAL</text>
+<text x="40" y="413" fill="#6B4C18" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25" text-anchor="start" letter-spacing="0" data-limit="234">13 detectados</text>
+<text x="287" y="413" fill="#6B4C18" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25" text-anchor="start" letter-spacing="0" data-limit="249">2 omitidos</text>
+<text x="1080" y="410" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="14.8" text-anchor="end" letter-spacing="1.4" data-limit="380">DATOS SINTÉTICOS</text>
+<text x="40" y="458" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="19.5" text-anchor="start" letter-spacing="0" data-limit="1037">Quince cruces de referencia en dos vídeos reservados. Ningún evento adicional.</text>
+</svg>

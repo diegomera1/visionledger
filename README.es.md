@@ -10,6 +10,14 @@ Un equipo de bodega necesita comprobar qué objeto cruzó una línea y en qué m
 
 ![Fotograma de referencia de una omisión](docs/images/miss.png)
 
+## Recorrido técnico
+
+![Del resultado al fotograma original](docs/decision.es.svg)
+
+Sigue un evento con marca de tiempo hasta su fotograma y su clip. Después inspecciona las dos cajas superpuestas que el detector omitió. La medición se limita a estas escenas sintéticas.
+
+[Pruebas y resultados](docs/evidence.md) · [Guía de estudio](docs/study.md) · [Asistencia de IA](docs/AI-ASSISTANCE.md)
+
 ## Instalación
 
 Usa Python 3.12 con uv, Node 24.22.3, npm 11, FFmpeg con libx264 y un navegador compatible con H.264. En una terminal POSIX, ejecuta lo siguiente desde la raíz.
